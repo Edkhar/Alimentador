@@ -1041,16 +1041,6 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 124.46) (xy 68.58 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b5e1956-53cd-4052-bb4c-44a95d26aaad")
-	)
-	(wire
-		(pts
 			(xy 62.23 129.54) (xy 68.58 129.54)
 		)
 		(stroke
@@ -1091,16 +1081,6 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 121.92) (xy 68.58 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "977fd261-d759-4d42-87c0-6f32ad9b28ca")
-	)
-	(wire
-		(pts
 			(xy 46.99 76.2) (xy 46.99 78.74)
 		)
 		(stroke
@@ -1118,16 +1098,6 @@
 			(type default)
 		)
 		(uuid "9e7655c6-b1ea-415b-8685-7067cafe9bda")
-	)
-	(wire
-		(pts
-			(xy 62.23 119.38) (xy 68.58 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3ca3363-53d5-453e-84fa-133a8fa3fa59")
 	)
 	(wire
 		(pts
@@ -1321,28 +1291,6 @@
 			)
 		)
 	)
-	(global_label "Y"
-		(shape input)
-		(at 68.58 119.38 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "49e7bc9f-752c-4ea2-af80-18622978518b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 72.6538 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "DT_H"
 		(shape input)
 		(at 68.58 127 0)
@@ -1400,50 +1348,6 @@
 		(uuid "6864a705-f3ed-4f8f-b943-ba536557195b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 77.5523 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CKA_SENS"
-		(shape input)
-		(at 68.58 121.92 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "74e76704-4696-4f11-b32c-99f3d6da7de2")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 81.0599 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "RES_SENS"
-		(shape input)
-		(at 68.58 124.46 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8883a396-1e16-498f-aad5-93d5f5dafb96")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 81.0598 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
