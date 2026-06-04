@@ -6,6 +6,7 @@ fp-info-cache
 #Archivos temporales
 *~
 *.swp
+*.lck
 
 #VSCode
 .vscode/
